@@ -268,7 +268,7 @@ for the full picture.
   atomically under `~/.cache/rightsize/` - the binary lands last, so a crashed
   install is detected and repaired, never half-trusted. A cross-process lock
   keeps parallel test binaries from racing. rightsize's version is the version
-  of the msb release it pins: rightsize 0.8.1 runs msb 0.8.1.
+  of the msb release it pins: rightsize 0.8.4 runs msb 0.8.4.
 - **Attached-mode supervision.** Each container is a held child process
   supervising its microVM; the image's `ENTRYPOINT` runs exactly as it would
   under Docker.

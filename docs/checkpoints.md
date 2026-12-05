@@ -194,7 +194,7 @@ A checkpoint's `checkpoint_ref` is backend-native, and its shape differs by back
   `msb snapshot save` and `msb snapshot rm`, which take a group, never the member
   path. The ref stays opaque either way — nothing in the public API changes beyond
   this shape. Checkpoints and archives made by rightsize 0.7.x are not supported
-  under msb 0.8.1; take them again.
+  under msb 0.8; take them again.
 
 Both are random per checkpoint (never reused across calls).
 
