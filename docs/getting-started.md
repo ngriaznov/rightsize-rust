@@ -5,8 +5,8 @@
 ```toml
 # Cargo.toml
 [dev-dependencies]
-rightsize = "0.8.1"
-rightsize-modules = "0.8.1"
+rightsize = "0.8.4"
+rightsize-modules = "0.8.4"
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 ```
 
